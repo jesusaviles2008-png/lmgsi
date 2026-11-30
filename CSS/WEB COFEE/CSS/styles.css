@@ -125,7 +125,7 @@ nav a:hover {
     object-fit: contain;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 1000px) {
     #header {
         padding: 15px 20px 30px;
     }
@@ -170,14 +170,50 @@ nav a:hover {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
 
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-    }
+/* Sección About Us */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    width: min(800px, calc(100% - 40px));
+    min-height: 260px;
+    margin: 100px auto;
+    padding: 30px 40px;
+    background-color: #f9f4f4;
+    color: #000;
 }
+
+.about-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-imagen img {
+    display: block;
+    width: min(100%, 200px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-texto {
+    text-align: center;
+}
+
+.about-texto h2 {
+    margin-bottom: 18px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.about-texto p {
+    color: #444;
+    font-size: 10px;
+    line-height: 2;
+}
+
+
